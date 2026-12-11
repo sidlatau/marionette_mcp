@@ -2,7 +2,7 @@
 
 - **Behaviour change:** compact `get_interactive_elements` now drops properties at the default value their widget declares, as the widget inspector does. An untouched `TextField` no longer carries `obscureText`, `smartDashesType`, `maxLines`, `cursorWidth` and a dozen more flags, and an enabled button no longer reports `enabled: true`. Values that differ from the default, such as `obscureText: true` or `enabled: false`, are still reported
 
-# 1.0.0-dev.1
+# 1.0.0
 
 - **Breaking:** Remove the `MarionetteConfiguration` API deprecated in 0.7.0. Replace `isInteractiveWidget` with `isInteractiveElement`, `shouldStopTraversal` with `shouldStopTraversalAtElement`, `isInteractiveWidgetType` with `isElementInteractive` and `shouldStopAtType` with `shouldStopAtElement`. The `Element` callbacks match generic widgets and subclasses, which a `Type` compared with `==` misses
 - Add `marionette_cupertino`, an optional package for apps built with the `cupertino_ui` widget library: `configuration.withCupertinoUi()` lets `get_interactive_elements`, `tap` and `enter_text` work with its buttons, text and search fields, checkboxes, radios, switches, sliders and segmented controls. It needs Flutter 3.44 or newer; `marionette_flutter` keeps its Flutter 3.27 minimum
